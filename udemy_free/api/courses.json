@@ -1,7 +1,82 @@
 {
-  "updated_at": "2026-12-05T23:06:49Z",
-  "count": 956,
+  "updated_at": "2026-12-06T07:05:18Z",
+  "count": 970,
   "courses": [
+    {
+      "url": "https://www.udemy.com/course/adobe-illustrator-course-for-graphics-design/?couponCode=8F3687D169A9E674E00B",
+      "coupon_code": "8F3687D169A9E674E00B",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/adobe-photoshop-course-from-basic-to-advacned-for-graphics/?couponCode=F07E84F2ECBCBC4FE61C",
+      "coupon_code": "F07E84F2ECBCBC4FE61C",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/advanced-wordpress-course-for-professionals/?couponCode=DE816D4FE45EBBFF6ABF",
+      "coupon_code": "DE816D4FE45EBBFF6ABF",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/ai-agents-copilot-studio-azure-foundry-microsoft-foundry/?couponCode=A7F2C4C407B74EDD406A",
+      "coupon_code": "A7F2C4C407B74EDD406A",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/become-master-in-uipath-world/?couponCode=455DD728BFA5B2E2C1CF",
+      "coupon_code": "455DD728BFA5B2E2C1CF",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/complete-java-programming-bootcamp-learn-to-code-in-java/?couponCode=9B5B63E601F7F02A67EE",
+      "coupon_code": "9B5B63E601F7F02A67EE",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/essential-microsoft-powerpoint-course-for-everyone/?couponCode=D1B2D00D6CD23A5078E9",
+      "coupon_code": "D1B2D00D6CD23A5078E9",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=C59810997DCC16CFA760",
+      "coupon_code": "C59810997DCC16CFA760",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/learn-html-and-css-from-beginning-to-advanced/?couponCode=1B798D8C6374C66188C0",
+      "coupon_code": "1B798D8C6374C66188C0",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/learn-t-shirt-design-with-adobe-photoshop-and-illustrator/?couponCode=DD24B9C0AEE0AE187BB0",
+      "coupon_code": "DD24B9C0AEE0AE187BB0",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/master-c-language-c-programming-language-for-beginners/?couponCode=69C484E63D8AB3D74D54",
+      "coupon_code": "69C484E63D8AB3D74D54",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/microsoft-excel-data-analysis-become-a-data-analysis-expert/?couponCode=AE2BC7C63D81F284659A",
+      "coupon_code": "AE2BC7C63D81F284659A",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/microsoft-excel-data-visualization-with-charts-graphs/?couponCode=CA23DAA0415D39959706",
+      "coupon_code": "CA23DAA0415D39959706",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/microsoft-excel-formulas-and-functions-comprehensive-guide/?couponCode=26F4C929AE293A2A74EB",
+      "coupon_code": "26F4C929AE293A2A74EB",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/the-ultimate-sql-bootcamp-go-from-zero-to-hero/?couponCode=966EE7E4D46AB7F6B6EC",
+      "coupon_code": "966EE7E4D46AB7F6B6EC",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
     {
       "url": "https://www.udemy.com/course/analisis-de-datos-con-python/?couponCode=NOV25-4718522",
       "coupon_code": "NOV25-4718522",
@@ -615,11 +690,6 @@
     {
       "url": "https://www.udemy.com/course/dvwa-for-ethical-hackers-master-web-app-attacks/?couponCode=FC4C3A663C4EE1BDE037",
       "coupon_code": "FC4C3A663C4EE1BDE037",
-      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
-    },
-    {
-      "url": "https://www.udemy.com/course/forward-deployed-engineer-crash-course/?couponCode=C59810997DCC16CFA760",
-      "coupon_code": "C59810997DCC16CFA760",
       "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
     },
     {
