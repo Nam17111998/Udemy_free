@@ -1,7 +1,12 @@
 {
-  "updated_at": "2026-12-17T21:03:22Z",
-  "count": 963,
+  "updated_at": "2026-12-18T01:20:03Z",
+  "count": 964,
   "courses": [
+    {
+      "url": "https://www.udemy.com/course/agile-project-management-certification/?couponCode=181226_FREE",
+      "coupon_code": "181226_FREE",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
     {
       "url": "https://www.udemy.com/course/certified-nvidia-ai-expert/?couponCode=DECFREE01",
       "coupon_code": "DECFREE01",
@@ -53,11 +58,6 @@
       "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
     },
     {
-      "url": "https://www.udemy.com/course/maitrise-de-python-100-jours-100-projets/?couponCode=DECFREE03",
-      "coupon_code": "DECFREE03",
-      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
-    },
-    {
       "url": "https://www.udemy.com/course/nca-aiio-nvidia-certified-associate-ai-infrastructure-and-operations/?couponCode=DECFREE01",
       "coupon_code": "DECFREE01",
       "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
@@ -74,6 +74,11 @@
     },
     {
       "url": "https://www.udemy.com/course/quantum-computing-for-decision-makers-executive-essentials/?couponCode=DECFREE03",
+      "coupon_code": "DECFREE03",
+      "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
+    },
+    {
+      "url": "https://www.udemy.com/course/maitrise-de-python-100-jours-100-projets/?couponCode=DECFREE03",
       "coupon_code": "DECFREE03",
       "image_url": "https://s.udemycdn.com/meta/default-meta-image-v4.png"
     },
